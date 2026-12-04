@@ -8,6 +8,11 @@ date: 2026-12-09
 type: "intel"
 intel_type: "TECHNIQUE"
 tags: ["SIGNALS", "Ransomware", "Cyber Resilience", "Identity Security", "Incident Response", "MITRE ATT&CK", "MITRE ATLAS", "Mandiant", "CISO", "Risk Management"]
+visual:
+  kind: "stat"
+  value: "Days → weeks"
+  caption: "How far recovery stretches when attackers own the identity system"
+  source: "Mandiant M-Trends 2026"
 ---
 
 ## The INTEL

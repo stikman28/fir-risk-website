@@ -82,7 +82,7 @@
         {{- $month = $thisMonth }}
     <p class="feed-month" data-feed-month>{{ $thisMonth }}</p>
       {{- end }}
-    <article class="feed-card feed-card--{{ $kind }}{{ if $img }} feed-card--visual{{ end }}" data-feed-item data-type="{{ $kind }}" data-topics="{{ delimit $keys " " }}">
+    <article class="feed-card feed-card--{{ $kind }}{{ if or $img .Params.visual }} feed-card--visual{{ end }}" data-feed-item data-type="{{ $kind }}" data-topics="{{ delimit $keys " " }}">
       <div class="feed-card-body">
         <p class="feed-meta">
           <span class="feed-kind feed-kind--{{ $kind }}">{{ $kindLabel }}</span>
@@ -107,6 +107,9 @@
         </p>
         {{- end }}
       </div>
+      {{- with .Params.visual }}
+      {{ partial "feed-visual.html" . }}
+      {{- end }}
       {{- with $img }}
       <div class="feed-card-image">
         <img src="{{ . }}" width="800" height="450" loading="lazy" decoding="async" alt="">

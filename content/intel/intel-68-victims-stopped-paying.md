@@ -8,6 +8,13 @@ date: 2026-12-07
 type: "intel"
 intel_type: "TREND"
 tags: ["SIGNALS", "Ransomware", "Cyber Resilience", "Backup and Recovery", "MITRE ATT&CK", "MITRE ATLAS", "Mandiant", "Verizon DBIR", "Intel 471", "CISO", "Risk Management"]
+visual:
+  kind: "bars"
+  bars:
+    - {label: "A year earlier", value: 65, display: "65%"}
+    - {label: "Latest", value: 69, display: "69%"}
+  caption: "Ransomware victims who didn't pay"
+  source: "Verizon DBIR 2026"
 ---
 
 ## The INTEL
