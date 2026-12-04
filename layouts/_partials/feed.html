@@ -73,7 +73,7 @@
       {{- $img := "" -}}
       {{- with .Params.thumbnail -}}
         {{- with resources.Get (strings.TrimPrefix "/" .) -}}
-          {{- $img = (.Fill "480x270 webp q80").RelPermalink -}}
+          {{- $img = (.Fill "800x450 webp q80").RelPermalink -}}
         {{- end -}}
       {{- end -}}
 
@@ -82,7 +82,7 @@
         {{- $month = $thisMonth }}
     <p class="feed-month" data-feed-month>{{ $thisMonth }}</p>
       {{- end }}
-    <article class="feed-card feed-card--{{ $kind }}" data-feed-item data-type="{{ $kind }}" data-topics="{{ delimit $keys " " }}">
+    <article class="feed-card feed-card--{{ $kind }}{{ if $img }} feed-card--visual{{ end }}" data-feed-item data-type="{{ $kind }}" data-topics="{{ delimit $keys " " }}">
       <div class="feed-card-body">
         <p class="feed-meta">
           <span class="feed-kind feed-kind--{{ $kind }}">{{ $kindLabel }}</span>
@@ -93,7 +93,10 @@
           <span>{{ .ReadingTime }} min read</span>
         </p>
         <h3 id="feed-{{ .File.ContentBaseName }}" class="feed-title"><a href="{{ .RelPermalink }}" class="stretched-link">{{ .Title }}</a></h3>
-        <p class="feed-summary">{{ .Description }}</p>
+        {{/* Tuesday editions: the short description says what the edition covers; the long one is the opening paragraph */}}
+        {{- $summary := .Description -}}
+        {{- if eq $kind "tuesday" }}{{ with .Params.meta }}{{ with .description }}{{ $summary = . }}{{ end }}{{ end }}{{ end }}
+        <p class="feed-summary">{{ $summary }}</p>
         {{- with $action }}
         <p class="feed-action"><span class="feed-action-label">One action</span> {{ . }}</p>
         {{- end }}
@@ -106,7 +109,7 @@
       </div>
       {{- with $img }}
       <div class="feed-card-image">
-        <img src="{{ . }}" width="480" height="270" loading="lazy" decoding="async" alt="">
+        <img src="{{ . }}" width="800" height="450" loading="lazy" decoding="async" alt="">
       </div>
       {{- end }}
     </article>
