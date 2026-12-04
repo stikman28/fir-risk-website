@@ -8,6 +8,13 @@ date: 2026-04-09
 type: "intel"
 intel_type: "TREND"
 tags: ["AI Agents", "Automation", "AI Governance", "Anthropic", "Enterprise AI", "Agentic AI", "Human Oversight", "MITRE ATT&CK", "Risk Management", "Software Development"]
+visual:
+  kind: "bars"
+  bars:
+    - {label: "Eight months earlier", value: 27, display: "27%"}
+    - {label: "Latest", value: 39, display: "39%"}
+  caption: "Conversations that hand a complete task to AI"
+  source: "Anthropic Economic Index"
 ---
 ## The INTEL
 

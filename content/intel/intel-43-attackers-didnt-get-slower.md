@@ -8,6 +8,13 @@ date: 2026-10-29
 type: "intel"
 intel_type: "TREND"
 tags: ["Dwell Time", "Threat Detection", "Incident Response", "Cyber Resilience", "Threat Hunting", "Microsoft", "CISO", "Board Governance"]
+visual:
+  kind: "bars"
+  bars:
+    - {label: "A year earlier", value: 11, display: "11 days"}
+    - {label: "Latest", value: 14, display: "14 days"}
+  caption: "Global median time before an intruder is detected"
+  source: "Mandiant M-Trends 2026"
 ---
 
 ## The INTEL

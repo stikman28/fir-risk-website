@@ -8,6 +8,11 @@ date: 2026-10-27
 type: "intel"
 intel_type: "TREND"
 tags: ["AI Security", "AI Governance", "Browser Security", "Data Protection", "Microsoft", "Shadow AI", "CISO", "Risk Management"]
+visual:
+  kind: "stat"
+  value: "~900,000"
+  caption: "Installs of malicious browser extensions posing as AI assistants"
+  source: "Microsoft Digital Defense Report 2026"
 ---
 
 ## The INTEL

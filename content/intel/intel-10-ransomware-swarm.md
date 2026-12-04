@@ -8,6 +8,11 @@ date: 2026-04-01
 type: "intel"
 intel_type: "TREND"
 tags: ["Ransomware", "IBM X-Force", "Red Canary", "Threat Detection", "MITRE ATT&CK", "Risk Management"]
+visual:
+  kind: "stat"
+  value: "109"
+  caption: "Active ransomware groups, up 49% in a year"
+  source: "IBM X-Force Threat Intelligence Index 2026"
 ---
 
 ## The INTEL

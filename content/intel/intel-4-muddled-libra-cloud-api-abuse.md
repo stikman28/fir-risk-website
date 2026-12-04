@@ -9,6 +9,11 @@ type: "intel"
 intel_type: "THREAT ALERT"
 thumbnail: "/images/intel/intel-4-muddled-libra-cloud-api-abuse.png"
 tags: ["Muddled Libra", "Scattered Spider", "Cloud Security", "Microsoft Graph API", "Identity Security", "MITRE ATT&CK", "Unit 42", "Ransomware"]
+visual:
+  kind: "steps"
+  steps: ["Call the help desk", "Reset a password", "Use the cloud's own APIs and admin consoles"]
+  caption: "Muddled Libra's playbook: no malware needed"
+  source: "Unit 42 Global Incident Response Report 2026"
 ---
 ## The INTEL
 

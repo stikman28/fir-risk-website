@@ -8,6 +8,13 @@ date: 2026-04-02
 type: "intel"
 intel_type: "THREAT ALERT"
 tags: ["Identity Security", "Red Canary", "IBM X-Force", "Credential Theft", "Cloud Security", "MITRE ATT&CK", "Risk Management"]
+visual:
+  kind: "bars"
+  bars:
+    - {label: "2024", value: 20, display: "20%"}
+    - {label: "2025", value: 53, display: "53%"}
+  caption: "Identity threats as a share of detection volume"
+  source: "Red Canary Threat Detection Report 2026"
 ---
 
 ## The INTEL

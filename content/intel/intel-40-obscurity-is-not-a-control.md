@@ -8,6 +8,11 @@ date: 2026-10-20
 type: "intel"
 intel_type: "TREND"
 tags: ["Attack Surface Management", "Vulnerability Management", "SMB", "AI Security", "Anthropic", "Patch Management", "CISO", "Risk Management"]
+visual:
+  kind: "stat"
+  value: "~50"
+  caption: "Organizations targeted by one espionage group running an automated exploit foundry"
+  source: "Anthropic threat report, September 2026"
 ---
 
 ## The INTEL

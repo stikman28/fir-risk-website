@@ -8,6 +8,14 @@ date: 2026-07-22
 type: "intel"
 intel_type: "TREND"
 tags: ["Cyber Resilience", "Business Continuity", "Disaster Recovery", "Economic Impact", "CISO", "Risk Management", "Board Governance"]
+visual:
+  kind: "bars"
+  bars:
+    - {label: "Within a week", value: 1.4, display: "1.4%"}
+    - {label: "From week two", value: 4.6, display: "4.6%"}
+    - {label: "Almost two weeks", value: 13.7, display: "13.7%"}
+  caption: "Modeled loss as a share of monthly national GDP, by time to restore"
+  source: "Microsoft & Accenture, Securing Nations in the Intelligent Economy"
 ---
 
 ## The INTEL

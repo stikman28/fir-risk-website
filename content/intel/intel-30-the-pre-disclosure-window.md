@@ -8,6 +8,13 @@ date: 2026-07-15
 type: "intel"
 intel_type: "VULNERABILITY"
 tags: ["Vulnerability Management", "CISA KEV", "Exploit Intelligence", "Pre-Disclosure Exploitation", "Exposure Management", "Patch Management", "CISO", "MITRE ATT&CK", "Risk Management"]
+visual:
+  kind: "bars"
+  bars:
+    - {label: "2024", value: 23.6, display: "23.6%"}
+    - {label: "2025", value: 28.96, display: "28.96%"}
+  caption: "Known-exploited flaws attacked on or before disclosure day"
+  source: "VulnCheck 2026 Exploit Intelligence Report"
 ---
 
 ## The INTEL

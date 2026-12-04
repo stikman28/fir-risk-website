@@ -8,6 +8,11 @@ date: 2026-04-24
 type: "intel"
 intel_type: "TREND"
 tags: ["Insider Threat", "Deepfake", "Identity Verification", "HR Security", "Nation-State", "Social Engineering", "Trend Micro", "Synthetic Identity", "Remote Work", "MITRE ATT&CK", "Risk Management"]
+visual:
+  kind: "steps"
+  steps: ["A polished résumé passes the screen", "The video interview feels off, but passes", "The laptop ships to a forwarding address", "Standard onboarding grants access"]
+  caption: "The fake remote worker playbook"
+  source: "Publicly reported cases, 2024–2025"
 ---
 ## The INTEL
 

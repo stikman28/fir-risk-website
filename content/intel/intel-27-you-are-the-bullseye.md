@@ -8,6 +8,11 @@ date: 2026-07-02
 type: "intel"
 intel_type: "SECTOR ALERT"
 tags: ["Small Business", "SMB", "Ransomware", "Backups", "Cyber Resilience", "Third-Party Risk", "Verizon DBIR", "CISO", "MITRE ATT&CK", "Risk Management"]
+visual:
+  kind: "stat"
+  value: "96%"
+  caption: "Ransomware victims that are small and mid-sized businesses"
+  source: "Verizon DBIR 2026"
 ---
 ## The INTEL
 

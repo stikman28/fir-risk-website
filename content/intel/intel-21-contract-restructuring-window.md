@@ -8,6 +8,11 @@ date: 2026-04-30
 type: "intel"
 intel_type: "TREND"
 tags: ["Vendor Management", "Procurement", "Contract Architecture", "AI Defense", "Glasswing", "GPT-5.5", "CFO", "CISO", "Cyber Spend", "Risk Management", "Board Governance"]
+visual:
+  kind: "stat"
+  value: "7 days"
+  caption: "Between two frontier labs' defensive AI releases: April 16 and April 23, 2026"
+  source: "Anthropic and OpenAI announcements"
 ---
 
 ## The INTEL

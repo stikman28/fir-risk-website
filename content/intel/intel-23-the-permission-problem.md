@@ -8,6 +8,13 @@ date: 2026-06-25
 type: "intel"
 intel_type: "TECHNIQUE"
 tags: ["Privilege Escalation", "Identity Security", "Active Directory", "Privileged Access", "Least Privilege", "Verizon DBIR", "CISO", "MITRE ATT&CK", "Risk Management"]
+visual:
+  kind: "bars"
+  bars:
+    - {label: "Privilege management", value: 65, display: "65%"}
+    - {label: "Patching", value: 10, display: "~10%"}
+  caption: "Privilege-escalation techniques each control mitigates"
+  source: "Verizon DBIR 2026"
 ---
 ## The INTEL
 

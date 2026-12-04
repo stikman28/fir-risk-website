@@ -8,6 +8,11 @@ date: 2026-10-15
 type: "intel"
 intel_type: "THREAT ALERT"
 tags: ["AI Security", "Credential Theft", "API Keys", "Third-Party Risk", "Anthropic", "Agentic AI", "CISO", "Risk Management"]
+visual:
+  kind: "steps"
+  steps: ["Loot: stolen keys resell", "Compute: their workloads run at your expense", "Cover: the activity is attributed to you"]
+  caption: "What an attacker gains from your AI keys"
+  source: "Anthropic threat report, September 2026"
 ---
 
 ## The INTEL

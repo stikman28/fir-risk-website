@@ -8,6 +8,11 @@ date: 2026-10-16
 type: "intel"
 intel_type: "THREAT ALERT"
 tags: ["Third-Party Risk", "SaaS Security", "Supply Chain", "Credential Theft", "Identity Security", "AI Security", "Anthropic", "CISO", "Risk Management"]
+visual:
+  kind: "stat"
+  value: "~3 hours"
+  caption: "From one stolen developer token to full admin control of a victim's cloud"
+  source: "Anthropic threat report, September 2026"
 ---
 
 ## The INTEL

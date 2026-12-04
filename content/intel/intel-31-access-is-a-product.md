@@ -8,6 +8,11 @@ date: 2026-07-16
 type: "intel"
 intel_type: "TREND"
 tags: ["Third-Party Risk", "Supply Chain Security", "Initial Access Brokers", "Ransomware", "Credential Security", "Vendor Risk Management", "CISO", "MITRE ATT&CK", "Risk Management"]
+visual:
+  kind: "steps"
+  steps: ["A broker acquires access", "Access is priced and sold", "A ransomware operator does the extortion"]
+  caption: "Access as a product: the preparation happens before your name comes up"
+  source: "Rapid7 2026 Global Threat Landscape Report"
 ---
 
 ## The INTEL

@@ -7,6 +7,11 @@ type: "intel"
 intel_type: "TREND"
 thumbnail: "/images/intel/intel-2-human-in-the-loop.png"
 tags: ["AI Security", "NIST", "CISO", "MITRE ATT&CK", "SOC"]
+visual:
+  kind: "steps"
+  steps: ["Tools detect, people review", "People tune the tools", "People triage before escalation"]
+  caption: "NIST controls that keep a person in the loop: DE.AE-02, DE.CM-01, RS.MA-02"
+  source: "NIST CSF 2.0"
 ---
 ## The INTEL
 

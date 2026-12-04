@@ -8,6 +8,11 @@ date: 2026-04-08
 type: "intel"
 intel_type: "TREND"
 tags: ["AI Agents", "Machine Identity", "Identity Security", "AI Governance", "Shadow IT", "Anthropic", "Enterprise AI", "Agentic AI", "MITRE ATT&CK", "Risk Management"]
+visual:
+  kind: "stat"
+  value: "57%"
+  caption: "Organizations that deploy AI agents for multi-stage workflows"
+  source: "Anthropic 2026 State of AI Agents Report"
 ---
 ## The INTEL
 
