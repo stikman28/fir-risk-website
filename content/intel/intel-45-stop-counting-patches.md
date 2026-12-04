@@ -8,6 +8,11 @@ date: 2026-10-31
 type: "intel"
 intel_type: "TREND"
 tags: ["Board Governance", "Cyber Risk", "Vulnerability Management", "Exposure Management", "Patch Management", "Microsoft", "CISO", "Risk Management"]
+visual:
+  kind: "stat"
+  value: "< 24 hours"
+  caption: "Median time from a flaw found in the wild to a working exploit. Fixing it can take 30–60 days."
+  source: "Microsoft Digital Defense Report 2026"
 ---
 
 ## The INTEL

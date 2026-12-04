@@ -8,6 +8,11 @@ date: 2026-11-02
 type: "intel"
 intel_type: "TECHNIQUE"
 tags: ["AI Governance", "Agentic AI", "Prompt Injection", "OWASP", "OpenAI", "AI Security", "CISO", "Risk Management"]
+visual:
+  kind: "steps"
+  steps: ["Untrusted input", "Sensitive data", "State change or external communication"]
+  caption: "Rule of Two: an agent with all three needs human approval for each action"
+  source: "OWASP Top 10 for LLM Applications 2026"
 ---
 
 ## The INTEL

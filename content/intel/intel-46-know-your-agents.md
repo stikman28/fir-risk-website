@@ -8,6 +8,11 @@ date: 2026-11-01
 type: "intel"
 intel_type: "TREND"
 tags: ["AI Governance", "Agentic AI", "AI Security", "OpenAI", "Google", "CISO", "Board Governance", "Risk Management"]
+visual:
+  kind: "steps"
+  steps: ["Accountable owner", "Business purpose", "Systems and data it can reach", "Actions it can take"]
+  caption: "What an inventory records for each AI agent"
+  source: "OpenAI, Agent security in the enterprise"
 ---
 
 ## The INTEL

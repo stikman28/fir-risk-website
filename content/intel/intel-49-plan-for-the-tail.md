@@ -8,6 +8,13 @@ date: 2026-11-04
 type: "intel"
 intel_type: "TREND"
 tags: ["Cyber Risk Quantification", "Cyber Loss Data", "Cyentia Institute", "IRIS", "Cyber Insurance", "Risk Assessment", "CFO", "Risk Management"]
+visual:
+  kind: "bars"
+  bars:
+    - {label: "Median", value: 0.357, display: "$357K"}
+    - {label: "95th percentile", value: 9.1, display: "$9.1M"}
+  caption: "Cyber incident loss for a company under $100M in revenue"
+  source: "Cyentia Institute, IRIS Xtreme 2026"
 ---
 
 ## The INTEL

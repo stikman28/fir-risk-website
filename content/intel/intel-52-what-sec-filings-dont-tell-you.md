@@ -8,6 +8,11 @@ date: 2026-11-09
 type: "intel"
 intel_type: "FILING INTEL"
 tags: ["SEC Disclosure", "Materiality", "Cyber Loss Data", "Cyentia Institute", "Board Governance", "Risk Assessment", "CFO", "Risk Management"]
+visual:
+  kind: "stat"
+  value: "22 of 205"
+  caption: "SEC 8-K cyber incident filings that gave any estimate of financial impact"
+  source: "Cyentia Institute, IRIS Xtreme 2026"
 ---
 
 ## The INTEL
