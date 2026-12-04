@@ -37,6 +37,12 @@ description: "AI solutions, data platforms, and risk intelligence for cyber, fra
 </div>
 
 <div class="py-4">
+  <h2 id="latest-research" class="mb-1">Latest research</h2>
+  <p class="text-muted mb-2">Tuesday editions, INTEL briefs and reports, newest first. Free, no sign-up.</p>
+{{< feed limit="6" more="/intel/" >}}
+</div>
+
+<div class="py-4">
   <div class="row g-4">
     <div class="col-lg-6">
       <div class="card h-100 p-4 p-md-5">

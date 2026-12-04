@@ -1,0 +1,116 @@
+{{/*
+  Research feed: one scrolling list of Tuesday editions, INTEL briefs and reports, newest first.
+  Params (dict): "limit" (int, 0 = all), "filters" (bool), "moreUrl" (string, link shown under a limited feed).
+  Filtering is done in the browser by static/js/feed.js. Topic groups are defined below.
+  Card heading ids are prefixed "feed-" so they never collide with other headings on the page.
+*/}}
+{{- $limit := .limit | default 0 -}}
+{{- $filters := .filters | default false -}}
+{{- $moreUrl := .moreUrl | default "" -}}
+
+{{- $topics := slice
+  (dict "key" "ransomware"  "label" "Ransomware"        "tags" (slice "Ransomware" "Cyber Resilience" "Incident Response"))
+  (dict "key" "third-party" "label" "Third-Party Risk"  "tags" (slice "Third-Party Risk" "Supply Chain" "Concentration Risk"))
+  (dict "key" "ai"          "label" "AI"                "tags" (slice "AI Security" "Agentic AI" "AI Governance" "AI" "AI Agents" "Shadow AI" "AI Risk" "MITRE ATLAS"))
+  (dict "key" "identity"    "label" "Identity"          "tags" (slice "Identity Security" "Credential Theft"))
+  (dict "key" "board"       "label" "Board & CEO"       "tags" (slice "Board Governance" "Board Oversight" "CEO" "CFO"))
+  (dict "key" "vulns"       "label" "Vulnerabilities"   "tags" (slice "Vulnerability Management" "Patch Management" "CISA KEV" "Exposure Management"))
+  (dict "key" "fraud"       "label" "Fraud"             "tags" (slice "Fraud" "Social Engineering" "Vishing"))
+  (dict "key" "filings"     "label" "SEC Filings"       "tags" (slice "SEC Disclosure" "Risk Factors"))
+  (dict "key" "signals"     "label" "SIGNALS 2026"      "tags" (slice "SIGNALS"))
+-}}
+
+{{- $pages := where site.RegularPages "Section" "in" (slice "intel" "tuesday" "reports") -}}
+{{- $pages = $pages.ByDate.Reverse -}}
+{{- $total := len $pages -}}
+{{- if gt $limit 0 }}{{ $pages = first $limit $pages }}{{ end -}}
+
+<div class="feed" data-feed{{ if $filters }} data-feed-filters{{ end }}>
+
+  {{- if $filters }}
+  <div class="feed-filters" role="group" aria-label="Filter the feed">
+    <div class="feed-filter-row">
+      <span class="feed-filter-label">Show</span>
+      <button type="button" class="feed-chip" data-feed-type="all" aria-pressed="true">Everything</button>
+      <button type="button" class="feed-chip" data-feed-type="tuesday" aria-pressed="false">Tuesday editions</button>
+      <button type="button" class="feed-chip" data-feed-type="intel" aria-pressed="false">INTEL briefs</button>
+      <button type="button" class="feed-chip" data-feed-type="report" aria-pressed="false">Reports</button>
+    </div>
+    <div class="feed-filter-row">
+      <span class="feed-filter-label">Topic</span>
+      <button type="button" class="feed-chip" data-feed-topic="all" aria-pressed="true">All topics</button>
+      {{- range $topics }}
+      <button type="button" class="feed-chip" data-feed-topic="{{ .key }}" aria-pressed="false">{{ .label }}</button>
+      {{- end }}
+    </div>
+    <p class="feed-count" data-feed-count aria-live="polite">{{ $total }} pieces, newest first</p>
+  </div>
+  {{- end }}
+
+  <div class="feed-list">
+    {{- $month := "" -}}
+    {{- range $pages -}}
+      {{- $p := . -}}
+      {{- $kind := "intel" -}}
+      {{- $kindLabel := "INTEL" -}}
+      {{- if eq .Section "tuesday" }}{{ $kind = "tuesday" }}{{ $kindLabel = "Tuesday edition" }}{{ end -}}
+      {{- if eq .Section "reports" }}{{ $kind = "report" }}{{ $kindLabel = "Report" }}{{ end -}}
+
+      {{- $keys := slice -}}
+      {{- range $topics -}}
+        {{- if intersect .tags ($p.Params.tags | default slice) }}{{ $keys = $keys | append .key }}{{ end -}}
+      {{- end -}}
+
+      {{/* INTEL: the one key action, taken from the bold line under "What To Do" */}}
+      {{- $action := "" -}}
+      {{- if eq $kind "intel" -}}
+        {{- $m := findRESubmatch `(?s)## What To Do[^\n]*\n+\*\*(.+?)\*\*` .RawContent 1 -}}
+        {{- with $m }}{{ $action = index (index . 0) 1 | markdownify | plainify | htmlUnescape }}{{ end -}}
+      {{- end -}}
+
+      {{/* Tuesday editions and reports: small image, resized at build time */}}
+      {{- $img := "" -}}
+      {{- with .Params.thumbnail -}}
+        {{- with resources.Get (strings.TrimPrefix "/" .) -}}
+          {{- $img = (.Fill "480x270 webp q80").RelPermalink -}}
+        {{- end -}}
+      {{- end -}}
+
+      {{- $thisMonth := .Date.Format "January 2006" -}}
+      {{- if ne $thisMonth $month -}}
+        {{- $month = $thisMonth }}
+    <p class="feed-month" data-feed-month>{{ $thisMonth }}</p>
+      {{- end }}
+    <article class="feed-card feed-card--{{ $kind }}" data-feed-item data-type="{{ $kind }}" data-topics="{{ delimit $keys " " }}">
+      <div class="feed-card-body">
+        <p class="feed-meta">
+          <span class="feed-kind feed-kind--{{ $kind }}">{{ $kindLabel }}</span>
+          {{- if eq .Params.category "best-of" }}<span class="feed-kind feed-kind--plain">Best of</span>{{ end }}
+          {{- with .Params.intel_type }}<span class="feed-kind feed-kind--plain">{{ . | lower | title }}</span>{{ end }}
+          <time datetime="{{ .Date.Format "2006-01-02" }}">{{ .Date.Format "Jan 2, 2006" }}</time>
+          <span aria-hidden="true">·</span>
+          <span>{{ .ReadingTime }} min read</span>
+        </p>
+        <h3 id="feed-{{ .File.ContentBaseName }}" class="feed-title"><a href="{{ .RelPermalink }}" class="stretched-link">{{ .Title }}</a></h3>
+        <p class="feed-summary">{{ .Description }}</p>
+        {{- with $action }}
+        <p class="feed-action"><span class="feed-action-label">One action</span> {{ . }}</p>
+        {{- end }}
+      </div>
+      {{- with $img }}
+      <div class="feed-card-image">
+        <img src="{{ . }}" width="480" height="270" loading="lazy" decoding="async" alt="">
+      </div>
+      {{- end }}
+    </article>
+    {{- end }}
+    <p class="feed-empty" data-feed-empty hidden>Nothing matches both filters. <button type="button" class="feed-reset" data-feed-reset>Show everything</button></p>
+  </div>
+
+  {{- if and (gt $limit 0) $moreUrl }}
+  <p class="feed-more"><a href="{{ $moreUrl }}" class="btn btn-outline-primary">Scroll all {{ $total }} pieces →</a></p>
+  {{- end }}
+</div>
+{{- if $filters }}
+<script src="/js/feed.js" defer></script>
+{{- end }}
