@@ -11,7 +11,7 @@ tags: ["Cloud Costs", "Technology Risk", "Third-Party Risk", "Procurement", "Ora
 visual:
   kind: "stat"
   value: "1–5 years"
-  caption: "Length of Oracle's cloud contracts, renewed at the customer's option"
+  caption: "How long an Oracle cloud contract commits the customer. Renewal is the customer's option."
   source: "Oracle SEC filings, 2026"
 ---
 
