@@ -105,7 +105,7 @@ buildFuture = true
     identifier = "intelligence"
     weight = 5
   [[menu.main]]
-    name = "INTEL Briefs"
+    name = "All Research"
     url = "/intel/"
     parent = "intelligence"
     weight = 1
@@ -115,20 +115,25 @@ buildFuture = true
     parent = "intelligence"
     weight = 2
   [[menu.main]]
+    name = "INTEL Briefs"
+    url = "/alerts/"
+    parent = "intelligence"
+    weight = 3
+  [[menu.main]]
     name = "Reports"
     url = "/reports/"
     parent = "intelligence"
-    weight = 3
+    weight = 4
   [[menu.main]]
     name = "Resources"
     url = "/resources/"
     parent = "intelligence"
-    weight = 4
+    weight = 5
   [[menu.main]]
     name = "How We Verify"
     url = "/how-we-verify/"
     parent = "intelligence"
-    weight = 5
+    weight = 6
   [[menu.main]]
     name = "Partners"
     url = "/partners/"

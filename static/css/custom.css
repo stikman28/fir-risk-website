@@ -385,3 +385,13 @@ main p a:not(.btn) {
   .feed-card-image { width: 100%; }
   .feed-title { font-size: 1.1rem; }
 }
+.feed-foot { margin: 0.55rem 0 0; display: flex; flex-wrap: wrap; gap: 0.2rem 1rem; font-size: 0.8rem; color: var(--feed-soft); }
+.feed-foot-label { font-size: 0.68rem; font-weight: 700; letter-spacing: 0.06em; text-transform: uppercase; margin-right: 0.3rem; }
+.feed-source { display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 1; overflow: hidden; }
+.feed-topics { white-space: nowrap; }
+
+/* Latest-of-each strip above the feed */
+.feed-strip-title { font-size: 1.05rem; margin: 0 0 0.5rem; }
+.feed-strip-title a { text-decoration: none; }
+.feed-strip-list { list-style: none; padding: 0; margin: 0 0 0.6rem; }
+.feed-strip-list li { padding: 0.35rem 0; border-bottom: 1px solid rgba(128, 128, 128, 0.22); font-size: 0.95rem; line-height: 1.35; }

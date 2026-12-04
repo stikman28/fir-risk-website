@@ -7,13 +7,43 @@
     <p class="lead">Original research and threat intelligence from the FIR Risk team. No paywalls. No registration required. We believe intelligence should be accessible.</p>
   </div>
 
+  {{/* Latest of each type at a glance (the old three columns, slimmed down) */}}
+  <div class="feed-strip row g-4 py-3">
+    <div class="col-md-4">
+      <h2 id="latest-tuesday" class="feed-strip-title"><a href="/tuesday/">FIR Risk Tuesday</a></h2>
+      <ul class="feed-strip-list">
+        {{ range first 3 (where (where site.RegularPages "Section" "tuesday") ".Params.category" "ne" "best-of") }}
+        <li><a href="{{ .RelPermalink }}">{{ .Title }}</a></li>
+        {{ end }}
+      </ul>
+      <a href="/tuesday/" class="fw-semibold">All editions →</a>
+    </div>
+    <div class="col-md-4">
+      <h2 id="latest-intel" class="feed-strip-title"><a href="/alerts/">FIR Risk INTEL</a></h2>
+      <ul class="feed-strip-list">
+        {{ range first 3 (where site.RegularPages "Section" "intel") }}
+        <li><a href="{{ .RelPermalink }}">{{ .Title }}</a></li>
+        {{ end }}
+      </ul>
+      <a href="/alerts/" class="fw-semibold">All INTEL briefs →</a>
+    </div>
+    <div class="col-md-4">
+      <h2 id="latest-reports" class="feed-strip-title"><a href="/reports/">Annual Reports</a></h2>
+      <ul class="feed-strip-list">
+        {{ range first 3 (where site.RegularPages "Section" "reports") }}
+        <li><a href="{{ .RelPermalink }}">{{ .Title }}</a></li>
+        {{ end }}
+      </ul>
+      <a href="/reports/" class="fw-semibold">All reports →</a>
+    </div>
+  </div>
+
+  <h2 id="all-research" class="mt-4 mb-0">All research</h2>
+
   {{/* Research feed: every Tuesday edition, INTEL brief and report in one scroll, with filters */}}
   <div class="py-2">
     {{ partial "feed.html" (dict "filters" true) }}
   </div>
-
-  {{/* The section pages remain for readers who want one type only */}}
-  <p class="py-4 mb-0">Browse by section: <a href="/tuesday/" class="fw-semibold">FIR Risk Tuesday</a> · <a href="/alerts/" class="fw-semibold">FIR Risk INTEL</a> · <a href="/reports/" class="fw-semibold">Annual Reports</a></p>
 
   {{/* Subscribe CTA */}}
   <div class="hero-section text-center py-4 mt-4">

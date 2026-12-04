@@ -57,8 +57,9 @@
       {{- if eq .Section "reports" }}{{ $kind = "report" }}{{ $kindLabel = "Report" }}{{ end -}}
 
       {{- $keys := slice -}}
+      {{- $labels := slice -}}
       {{- range $topics -}}
-        {{- if intersect .tags ($p.Params.tags | default slice) }}{{ $keys = $keys | append .key }}{{ end -}}
+        {{- if intersect .tags ($p.Params.tags | default slice) }}{{ $keys = $keys | append .key }}{{ $labels = $labels | append .label }}{{ end -}}
       {{- end -}}
 
       {{/* INTEL: the one key action, taken from the bold line under "What To Do" */}}
@@ -95,6 +96,12 @@
         <p class="feed-summary">{{ .Description }}</p>
         {{- with $action }}
         <p class="feed-action"><span class="feed-action-label">One action</span> {{ . }}</p>
+        {{- end }}
+        {{- if or $labels .Params.source }}
+        <p class="feed-foot">
+          {{- with .Params.source }}<span class="feed-source"><span class="feed-foot-label">Source</span> {{ . }}</span>{{ end }}
+          {{- with $labels }}<span class="feed-topics">{{ delimit . " · " }}</span>{{ end -}}
+        </p>
         {{- end }}
       </div>
       {{- with $img }}
