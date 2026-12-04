@@ -8,6 +8,11 @@ date: 2026-11-13
 type: "intel"
 intel_type: "TREND"
 tags: ["Cloud Costs", "Technology Risk", "Third-Party Risk", "Procurement", "Oracle", "Microsoft", "CFO", "Risk Management"]
+visual:
+  kind: "stat"
+  value: "1–5 years"
+  caption: "Length of Oracle's cloud contracts, renewed at the customer's option"
+  source: "Oracle SEC filings, 2026"
 ---
 
 ## The INTEL

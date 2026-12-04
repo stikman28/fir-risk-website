@@ -8,6 +8,15 @@ date: 2026-11-18
 type: "intel"
 intel_type: "TREND"
 tags: ["SIGNALS", "Vulnerability Management", "Exposure Management", "Mandiant", "Verizon DBIR", "MITRE ATLAS", "Board Governance", "Risk Management"]
+visual:
+  kind: "bars"
+  bars:
+    - {label: "IBM X-Force", value: 40, display: "40%"}
+    - {label: "Mandiant", value: 32, display: "32%"}
+    - {label: "Verizon DBIR", value: 31, display: "31%"}
+    - {label: "Microsoft", value: 24, display: "24%"}
+  caption: "Share of cases that began with an exploited flaw, in four datasets"
+  source: "2026 reports; each counts in its own way"
 ---
 
 ## The INTEL

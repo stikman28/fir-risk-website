@@ -8,6 +8,13 @@ date: 2026-11-22
 type: "intel"
 intel_type: "TREND"
 tags: ["SIGNALS", "Vulnerability Management", "Exposure Management", "Verizon DBIR", "CISA KEV", "MITRE ATLAS", "CISO", "Risk Management"]
+visual:
+  kind: "bars"
+  bars:
+    - {label: "2024", value: 38, display: "38%"}
+    - {label: "2025", value: 26, display: "26%"}
+  caption: "Critical known-exploited flaws that were fully fixed"
+  source: "Verizon DBIR 2026"
 ---
 
 ## The INTEL
