@@ -396,8 +396,8 @@ main p a:not(.btn) {
 .feed-strip-list { list-style: none; padding: 0; margin: 0 0 0.6rem; }
 .feed-strip-list li { padding: 0.35rem 0; border-bottom: 1px solid rgba(128, 128, 128, 0.22); font-size: 0.95rem; line-height: 1.35; }
 
-/* Visual cards (Tuesday editions, reports): image leads, text beside it */
-.feed-card--visual { flex-direction: row-reverse; gap: 1.5rem; padding: 1.5rem 0; }
+/* Visual cards: words on the left so every title starts on the same edge, picture on the right */
+.feed-card--visual { flex-direction: row; gap: 1.5rem; padding: 1.5rem 0; }
 .feed-card--visual .feed-card-image { width: 21rem; max-width: 42%; }
 .feed-card--visual .feed-card-image img { border-radius: 8px; box-shadow: 0 4px 18px rgba(0, 0, 0, 0.22); }
 .feed-card--visual .feed-title { font-size: 1.3rem; }
