@@ -8,6 +8,11 @@ date: 2026-11-15
 type: "intel"
 intel_type: "FILING INTEL"
 tags: ["Third-Party Risk", "Fourth-Party Risk", "Supply Chain Risk", "AI Supplier Risk", "Oracle", "Alphabet", "CFO", "Risk Management"]
+visual:
+  kind: "stat"
+  value: "$75.7B"
+  caption: "Alphabet's backstop obligations relating to data centers"
+  source: "Alphabet Form 10-Q, Q3 2026"
 ---
 
 ## The INTEL

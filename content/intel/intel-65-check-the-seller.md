@@ -8,6 +8,15 @@ date: 2026-11-30
 type: "intel"
 intel_type: "TREND"
 tags: ["SIGNALS", "Third-Party Risk", "Supply Chain", "Cyber Monday", "MITRE ATT&CK", "MITRE ATLAS", "Verizon DBIR", "IBM X-Force", "CISO", "Risk Management"]
+visual:
+  kind: "bars"
+  bars:
+    - {label: "2023", value: 9, display: "9%"}
+    - {label: "2024", value: 15, display: "15%"}
+    - {label: "2025", value: 30, display: "30%"}
+    - {label: "2026", value: 48, display: "48%"}
+  caption: "Breaches involving a third party, by DBIR edition"
+  source: "Verizon DBIR, 2023–2026 editions"
 ---
 
 ## The INTEL

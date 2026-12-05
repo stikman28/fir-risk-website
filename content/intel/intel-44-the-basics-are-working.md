@@ -8,6 +8,11 @@ date: 2026-10-30
 type: "intel"
 intel_type: "TREND"
 tags: ["Identity Security", "MFA", "Passkeys", "Passwordless", "Account Recovery", "Microsoft", "CISO", "Risk Management"]
+visual:
+  kind: "stat"
+  value: "−26%"
+  caption: "Password attacks, year over year"
+  source: "Microsoft Digital Defense Report 2026"
 ---
 
 ## The INTEL

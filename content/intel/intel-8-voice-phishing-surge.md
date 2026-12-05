@@ -8,6 +8,13 @@ date: 2026-03-27
 type: "intel"
 intel_type: "THREAT ALERT"
 tags: ["Voice Phishing", "Vishing", "Social Engineering", "Scattered Spider", "Mandiant", "M-Trends", "Cloud Security", "Identity Security", "MITRE ATT&CK"]
+visual:
+  kind: "bars"
+  bars:
+    - {label: "Voice phishing", value: 11, display: "11%"}
+    - {label: "Email phishing", value: 6, display: "6%"}
+  caption: "Share of initial infection vectors, 2025"
+  source: "Mandiant M-Trends 2026"
 ---
 ## The INTEL
 

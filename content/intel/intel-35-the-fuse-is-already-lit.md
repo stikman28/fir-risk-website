@@ -8,6 +8,13 @@ date: 2026-07-24
 type: "intel"
 intel_type: "REGULATORY"
 tags: ["Quantum Computing", "Post-Quantum Cryptography", "Data Protection", "Regulatory", "Compliance", "CISO", "Risk Management"]
+visual:
+  kind: "bars"
+  bars:
+    - {label: "AI", value: 66, display: "66%"}
+    - {label: "Quantum", value: 22, display: "22%"}
+  caption: "Executives who rank it the most game-changing technology. Migration deadlines: 2030 to 2035."
+  source: "Microsoft & Accenture, Securing Nations in the Intelligent Economy"
 ---
 
 ## The INTEL

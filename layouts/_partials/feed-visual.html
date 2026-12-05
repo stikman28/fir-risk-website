@@ -1,0 +1,31 @@
+{{/*
+  Key-fact visual for an INTEL card, drawn in HTML/CSS from front matter (no image file).
+  visual.kind: "stat"  -> value, caption, source
+               "bars"  -> bars [{label, value, display}], caption, source   (bar length = value / largest value)
+               "steps" -> steps [..], caption, source
+*/}}
+{{- $alt := printf "%s. Source: %s" (.caption | default "") (.source | default "") -}}
+<div class="feed-card-image feed-visual feed-visual--{{ .kind }}" role="img" aria-label="{{ $alt }}">
+  {{- if eq .kind "stat" }}
+  <p class="feed-visual-value{{ if gt (len (string .value)) 7 }} feed-visual-value--long{{ end }}">{{ .value }}</p>
+  {{- else if eq .kind "bars" }}
+  {{- $max := 0.0 }}{{ range .bars }}{{ if gt (float .value) $max }}{{ $max = float .value }}{{ end }}{{ end }}
+  <div class="feed-visual-bars">
+    {{- range .bars }}
+    <div class="feed-visual-bar-row">
+      <span class="feed-visual-bar-label">{{ .label }}</span>
+      <span class="feed-visual-bar-track"><span class="feed-visual-bar-fill" style="width: {{ math.Round (mul (div (float .value) $max) 100) }}%"></span></span>
+      <span class="feed-visual-bar-value">{{ .display }}</span>
+    </div>
+    {{- end }}
+  </div>
+  {{- else if eq .kind "steps" }}
+  <ol class="feed-visual-steps">
+    {{- range .steps }}
+    <li>{{ . }}</li>
+    {{- end }}
+  </ol>
+  {{- end }}
+  {{- with .caption }}<p class="feed-visual-caption">{{ . }}</p>{{ end }}
+  {{- with .source }}<p class="feed-visual-source">{{ . }}</p>{{ end }}
+</div>

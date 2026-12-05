@@ -8,6 +8,13 @@ date: 2026-11-05
 type: "intel"
 intel_type: "TREND"
 tags: ["Operational Resilience", "Business Interruption", "Supply Chain Risk", "Cyber Loss Data", "Cyentia Institute", "Cyber Insurance", "Risk Assessment", "Risk Management"]
+visual:
+  kind: "bars"
+  bars:
+    - {label: "All incidents", value: 8, display: "8%"}
+    - {label: "Costliest 5%", value: 43, display: "43%"}
+  caption: "Events that are mainly operational disruption"
+  source: "Cyentia Institute, IRIS Xtreme 2026"
 ---
 
 ## The INTEL

@@ -8,6 +8,11 @@ date: 2026-07-03
 type: "intel"
 intel_type: "TREND"
 tags: ["Ransomware", "Extortion", "Incident Response", "Board Governance", "Cyber Resilience", "Verizon DBIR", "CISO", "MITRE ATT&CK", "Risk Management"]
+visual:
+  kind: "stat"
+  value: "~9%"
+  caption: "Organizations named on ransomware leak sites that appear to have paid"
+  source: "Verizon DBIR 2026"
 ---
 ## The INTEL
 

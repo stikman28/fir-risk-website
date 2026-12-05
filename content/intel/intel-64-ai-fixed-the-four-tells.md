@@ -8,6 +8,11 @@ date: 2026-11-28
 type: "intel"
 intel_type: "TREND"
 tags: ["SIGNALS", "Deepfakes", "Fraud", "Social Engineering", "MITRE ATT&CK", "MITRE ATLAS", "Microsoft", "Verizon DBIR", "CISO", "Risk Management"]
+visual:
+  kind: "steps"
+  steps: ["Poor forged documents", "Non-native language", "Accents that didn't match", "A thin online presence"]
+  caption: "The four tells of impersonation fraud. AI fixes all four."
+  source: "Microsoft Digital Defense Report 2026"
 ---
 
 ## The INTEL

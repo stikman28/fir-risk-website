@@ -8,6 +8,13 @@ date: 2026-10-28
 type: "intel"
 intel_type: "TECHNIQUE"
 tags: ["Business Email Compromise", "Fraud Prevention", "Internal Controls", "Payroll", "Social Engineering", "Microsoft", "CFO", "Risk Management"]
+visual:
+  kind: "bars"
+  bars:
+    - {label: "Oct 2025", value: 17, display: "17%"}
+    - {label: "Jun 2026", value: 3, display: "3%"}
+  caption: "First impersonation emails that ask for money or a document"
+  source: "Microsoft Digital Defense Report 2026"
 ---
 
 ## The INTEL

@@ -7,6 +7,13 @@ type: "intel"
 intel_type: "SECTOR ALERT"
 thumbnail: "/images/intel/intel-1-law-firms-ransomware.png"
 tags: ["Ransomware", "Law Firms", "Legal", "MITRE ATT&CK"]
+visual:
+  kind: "bars"
+  bars:
+    - {label: "Law firms", value: 41, display: "41%"}
+    - {label: "All sectors", value: 36, display: "36%"}
+  caption: "Share of ransomware victims that paid, 2025"
+  source: "GuidePoint 2026 Ransomware Report"
 ---
 ## The INTEL
 

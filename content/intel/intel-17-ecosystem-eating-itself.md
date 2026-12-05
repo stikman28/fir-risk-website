@@ -8,6 +8,11 @@ date: 2026-04-22
 type: "intel"
 intel_type: "DEFENDER TAILWIND"
 tags: ["Ransomware", "Extortion", "Threat Intelligence", "Operation Endgame", "BreachForums", "Qilin", "DragonForce", "Black Basta", "Intel 471", "Rhadamanthys", "VenomRAT", "MITRE ATT&CK", "Defender Tailwind"]
+visual:
+  kind: "stat"
+  value: "81%"
+  caption: "Access brokers operating in 2025 that were new entrants"
+  source: "Intel 471, 2026 Cyber Threat Trends & Outlook"
 ---
 ## The INTEL
 

@@ -8,6 +8,11 @@ date: 2026-03-28
 type: "intel"
 intel_type: "THREAT ALERT"
 tags: ["Ransomware", "Initial Access Broker", "Evil Corp", "Mandiant", "M-Trends", "FAKEUPDATES", "RansomHub", "SOC", "MITRE ATT&CK"]
+visual:
+  kind: "stat"
+  value: "22 seconds"
+  caption: "Median handoff from access broker to ransomware operator. In 2022 it was over 8 hours."
+  source: "Mandiant M-Trends 2026"
 ---
 ## The INTEL
 

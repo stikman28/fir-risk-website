@@ -1,5 +1,6 @@
 <!-- FIR Risk Advisory Custom Styles -->
-<link rel="stylesheet" href="/css/custom.css">
+{{/* ?v= changes whenever the file changes, so browsers never keep an old copy (/css/* is cached for a week) */}}
+<link rel="stylesheet" href="/css/custom.css?v={{ os.ReadFile "static/css/custom.css" | md5 | truncate 10 "" }}">
 
 <!-- Google Search Console Verification -->
 <meta name="google-site-verification" content="dDzKtAoDdXsMnzGFnLHt0EG7ePF9yggAykUr21dUC4Y" />

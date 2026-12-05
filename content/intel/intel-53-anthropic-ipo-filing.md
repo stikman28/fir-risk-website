@@ -8,6 +8,11 @@ date: 2026-11-10
 type: "intel"
 intel_type: "FILING INTEL"
 tags: ["Anthropic", "IPO", "AI Supplier Risk", "Third-Party Risk", "SEC Filings", "Concentration Risk", "Risk Management"]
+visual:
+  kind: "stat"
+  value: "$900.9B"
+  caption: "Anthropic's committed spending, substantially all for compute and infrastructure"
+  source: "Anthropic Form S-1/A, Amendment No. 2"
 ---
 
 ## The INTEL

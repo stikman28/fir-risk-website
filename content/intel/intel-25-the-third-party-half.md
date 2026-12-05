@@ -8,6 +8,11 @@ date: 2026-06-30
 type: "intel"
 intel_type: "SECTOR ALERT"
 tags: ["Third-Party Risk", "Supply Chain Security", "Vendor Management", "Concentration Risk", "MFA", "Verizon DBIR", "CISO", "Board Governance", "MITRE ATT&CK", "Risk Management"]
+visual:
+  kind: "stat"
+  value: "48%"
+  caption: "Breaches involving a third party, up 60% in a year"
+  source: "Verizon DBIR 2026"
 ---
 ## The INTEL
 

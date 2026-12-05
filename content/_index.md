@@ -136,7 +136,7 @@ description: "AI solutions, data platforms, and risk intelligence for cyber, fra
       <div class="card h-100 p-4">
         <h3 id="fir-risk-intel" class="h5">FIR Risk INTEL</h3>
         <p>Real-time alerts on vulnerabilities, techniques, and regulatory shifts.</p>
-        <a href="/intel/" class="fw-semibold">View INTEL →</a>
+        <a href="/alerts/" class="fw-semibold">View INTEL →</a>
       </div>
     </div>
     <div class="col-md-4">
@@ -147,6 +147,10 @@ description: "AI solutions, data platforms, and risk intelligence for cyber, fra
       </div>
     </div>
   </div>
+
+  <h3 id="latest-research" class="h4 mt-5 mb-1">Latest research</h3>
+  <p class="text-muted mb-2">Tuesday editions, INTEL briefs and reports, newest first. Free, no sign-up.</p>
+{{< feed limit="30" more="/intel/" >}}
 </div>
 
 <div class="hero-section text-center py-5 mt-4">

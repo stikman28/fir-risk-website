@@ -8,6 +8,11 @@ date: 2026-12-04
 type: "intel"
 intel_type: "TECHNIQUE"
 tags: ["SIGNALS", "Third-Party Risk", "Supply Chain", "AI Security", "MITRE ATT&CK", "MITRE ATLAS", "IBM X-Force", "Mandiant", "CISO", "Risk Management"]
+visual:
+  kind: "steps"
+  steps: ["Publish something legitimate", "Gain users", "Push a malicious update"]
+  caption: "The rug pull: an attack built to get past the first review"
+  source: "MITRE ATLAS, AML.T0109"
 ---
 
 ## The INTEL

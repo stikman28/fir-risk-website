@@ -8,6 +8,13 @@ date: 2026-11-20
 type: "intel"
 intel_type: "TECHNIQUE"
 tags: ["SIGNALS", "Remote Access", "MFA", "MITRE ATT&CK", "MITRE ATLAS", "Mandiant", "CISO", "Risk Management"]
+visual:
+  kind: "bars"
+  bars:
+    - {label: "Exploited flaw", value: 27.7, display: "27.7%"}
+    - {label: "Remote-access service", value: 23.8, display: "23.8%"}
+  caption: "Share of 2025 investigations where each technique was seen"
+  source: "Mandiant M-Trends 2026 (T1190, T1133)"
 ---
 
 ## The INTEL

@@ -8,6 +8,11 @@ date: 2026-07-23
 type: "intel"
 intel_type: "THREAT ALERT"
 tags: ["AI Security", "Agentic AI", "Threat Intelligence", "Incident Response", "MITRE ATT&CK", "CISO", "SOC", "Risk Management"]
+visual:
+  kind: "stat"
+  value: "80–90%"
+  caption: "Share of an espionage campaign's attack lifecycle carried out by AI, by Anthropic's estimate"
+  source: "Anthropic, GTG-1002 disclosure, November 2025"
 ---
 
 ## The INTEL

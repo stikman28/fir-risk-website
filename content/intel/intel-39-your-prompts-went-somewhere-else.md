@@ -8,6 +8,11 @@ date: 2026-10-19
 type: "intel"
 intel_type: "REGULATORY"
 tags: ["Data Protection", "Privacy", "Shadow AI", "Third-Party Risk", "AI Governance", "Compliance", "Anthropic", "Risk Management"]
+visual:
+  kind: "stat"
+  value: "~300,000"
+  caption: "Customer requests one lab relayed to Claude in ten days, Anthropic alleges"
+  source: "Anthropic threat report, September 2026"
 ---
 
 ## The INTEL

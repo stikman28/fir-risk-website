@@ -8,6 +8,11 @@ date: 2026-10-14
 type: "intel"
 intel_type: "DEFENDER TAILWIND"
 tags: ["AI Security", "Agentic AI", "AI Governance", "Anthropic", "Enterprise Frontier Safeguards", "Insider Risk", "Data Protection", "CISO", "Risk Management"]
+visual:
+  kind: "steps"
+  steps: ["Anthropic runs detection across sessions and accounts", "The customer keeps the monitoring data under its own keys", "The customer receives every flag"]
+  caption: "How Enterprise Frontier Safeguards splits the work"
+  source: "Anthropic, October 2026"
 ---
 
 ## The INTEL

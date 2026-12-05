@@ -8,6 +8,13 @@ date: 2026-07-01
 type: "intel"
 intel_type: "TREND"
 tags: ["Insider Risk", "Shadow AI", "AI Governance", "Data Loss", "Privilege Misuse", "Verizon DBIR", "CISO", "Board Governance", "MITRE ATT&CK", "Risk Management"]
+visual:
+  kind: "bars"
+  bars:
+    - {label: "Convenience", value: 60, display: "60%"}
+    - {label: "Financial gain", value: 33, display: "33%"}
+  caption: "Motive in privilege-misuse cases"
+  source: "Verizon DBIR 2026"
 ---
 ## The INTEL
 

@@ -8,6 +8,11 @@ date: 2026-06-29
 type: "intel"
 intel_type: "TREND"
 tags: ["Artificial Intelligence", "AI Security", "Threat Intelligence", "Phishing", "Detection Engineering", "Verizon DBIR", "CISO", "MITRE ATT&CK", "Risk Management"]
+visual:
+  kind: "stat"
+  value: "< 1%"
+  caption: "Of 793 threat actors using AI, the share that reached a high or critical capability tier"
+  source: "Verizon DBIR 2026"
 ---
 ## The INTEL
 

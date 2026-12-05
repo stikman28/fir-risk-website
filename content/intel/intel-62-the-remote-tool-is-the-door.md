@@ -8,6 +8,11 @@ date: 2026-11-24
 type: "intel"
 intel_type: "TECHNIQUE"
 tags: ["SIGNALS", "Vishing", "Social Engineering", "Remote Access", "MITRE ATT&CK", "MITRE ATLAS", "Microsoft", "CrowdStrike", "CISO", "Risk Management"]
+visual:
+  kind: "stat"
+  value: "+502%"
+  caption: "Malicious voice calls over Microsoft Teams, in one year"
+  source: "Microsoft Digital Defense Report 2026"
 ---
 
 ## The INTEL

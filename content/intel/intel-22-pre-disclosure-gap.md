@@ -8,6 +8,13 @@ date: 2026-06-24
 type: "intel"
 intel_type: "VULNERABILITY"
 tags: ["Vulnerability Management", "CISA KEV", "Zero-Day", "Patch Management", "Exploitation", "Verizon DBIR", "CISO", "Risk Management", "MITRE ATT&CK"]
+visual:
+  kind: "bars"
+  bars:
+    - {label: "A year earlier", value: 20, display: "20%"}
+    - {label: "Latest", value: 31, display: "31%"}
+  caption: "Breaches that began with an exploited vulnerability"
+  source: "Verizon DBIR 2026"
 ---
 ## The INTEL
 

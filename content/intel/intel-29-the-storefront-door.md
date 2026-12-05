@@ -8,6 +8,14 @@ date: 2026-07-26
 type: "intel"
 intel_type: "SECTOR ALERT"
 tags: ["Retail", "Ecommerce", "Third-Party Risk", "Vendor Management", "Verizon DBIR", "Vulnerability Management", "CISO", "Risk Management"]
+visual:
+  kind: "bars"
+  bars:
+    - {label: "Exploited flaw", value: 42, display: "42%"}
+    - {label: "Credential abuse", value: 14, display: "14%"}
+    - {label: "Phishing", value: 9, display: "9%"}
+  caption: "How attackers get in, retail breaches"
+  source: "Verizon DBIR 2026"
 ---
 
 ## The INTEL

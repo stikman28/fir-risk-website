@@ -8,6 +8,13 @@ date: 2026-04-10
 type: "intel"
 intel_type: "TECHNIQUE"
 tags: ["AI Agents", "Supply Chain", "Machine Identity", "Multi-Agent Systems", "Identity Security", "Anthropic", "Enterprise AI", "Agentic AI", "MITRE ATT&CK", "Third-Party Risk"]
+visual:
+  kind: "bars"
+  bars:
+    - {label: "Vendor plus custom", value: 47, display: "47%"}
+    - {label: "Vendor agents only", value: 21, display: "21%"}
+  caption: "How organizations source their AI agents"
+  source: "Anthropic 2026 State of AI Agents Report"
 ---
 ## The INTEL
 

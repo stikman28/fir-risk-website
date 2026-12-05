@@ -9,6 +9,11 @@ type: "intel"
 intel_type: "TREND"
 thumbnail: "/images/intel/intel-3-llm-infrastructure-targeting.png"
 tags: ["AI Security", "LLM", "MITRE ATT&CK", "MITRE ATLAS", "OWASP", "CISO"]
+visual:
+  kind: "stat"
+  value: "91,000+"
+  caption: "Sessions recorded in two campaigns against LLM deployments"
+  source: "GreyNoise, January 2026"
 ---
 ## The INTEL
 

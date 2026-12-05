@@ -1,0 +1,2 @@
+{{/* Research feed. Usage: {{< feed limit="6" more="/intel/" >}} or {{< feed filters="true" >}} */}}
+{{- partial "feed.html" (dict "limit" (int (.Get "limit" | default 0)) "filters" (eq (.Get "filters") "true") "moreUrl" (.Get "more" | default "")) -}}

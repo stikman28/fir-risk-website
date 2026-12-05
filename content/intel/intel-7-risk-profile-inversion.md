@@ -8,6 +8,11 @@ date: 2026-03-26
 type: "intel"
 intel_type: "TREND"
 tags: ["Risk Management", "Ransomware", "Credential Theft", "Identity Security", "MITRE ATT&CK", "Picus", "CrowdStrike", "Enterprise Risk"]
+visual:
+  kind: "stat"
+  value: "−38%"
+  caption: "Encryption attacks in one year, as credential theft reached 23% prevalence"
+  source: "Picus Red Report 2026"
 ---
 ## The INTEL
 

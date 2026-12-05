@@ -8,6 +8,14 @@ date: 2026-11-06
 type: "intel"
 intel_type: "TECHNIQUE"
 tags: ["Identity Security", "Valid Accounts", "Third-Party Risk", "Initial Access", "Cyentia Institute", "MITRE ATT&CK", "CISO", "Risk Management"]
+visual:
+  kind: "bars"
+  bars:
+    - {label: "Stolen logins", value: 91, display: "91%"}
+    - {label: "Vendor or partner access", value: 65, display: "65%"}
+    - {label: "Exploited applications", value: 44, display: "44%"}
+  caption: "Share of losses in the costliest 5% of events, by way in. Shares overlap."
+  source: "Cyentia Institute, IRIS Xtreme 2026"
 ---
 
 ## The INTEL

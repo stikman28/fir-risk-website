@@ -8,6 +8,11 @@ date: 2026-12-11
 type: "intel"
 intel_type: "TECHNIQUE"
 tags: ["SIGNALS", "AI Security", "Agentic AI", "Ransomware", "Cyber Resilience", "MITRE ATT&CK", "MITRE ATLAS", "Mandiant", "CISO", "Risk Management"]
+visual:
+  kind: "stat"
+  value: "8 days"
+  caption: "A release carrying code to start a data-deleting AI agent stayed out before Amazon withdrew it"
+  source: "MITRE ATLAS, case study AML.CS0047"
 ---
 
 ## The INTEL

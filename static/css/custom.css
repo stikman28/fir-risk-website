@@ -340,3 +340,92 @@ main p a:not(.btn) {
   border-radius: 8px;
   padding: 6px 10px;
 }
+
+/* ── Research feed (layouts/_partials/feed.html) ───────────────────────── */
+.feed { --feed-line: rgba(22, 57, 63, 0.14); --feed-soft: rgba(22, 57, 63, 0.66); --feed-chip-bg: rgba(22, 57, 63, 0.05); --feed-accent: #0a7f63; }
+[data-bs-theme="dark"] .feed { --feed-line: rgba(255, 255, 255, 0.16); --feed-soft: rgba(255, 255, 255, 0.68); --feed-chip-bg: rgba(255, 255, 255, 0.06); --feed-accent: #00e5a9; }
+
+.feed-filters { padding: 0.75rem 0 0.5rem; border-bottom: 1px solid var(--feed-line); }
+.feed-filter-row { display: flex; gap: 0.5rem; align-items: center; overflow-x: auto; padding: 0.25rem 0; scrollbar-width: none; -webkit-overflow-scrolling: touch; }
+.feed-filter-row::-webkit-scrollbar { display: none; }
+.feed-filter-label { flex: none; width: 3.25rem; font-size: 0.75rem; font-weight: 600; letter-spacing: 0.06em; text-transform: uppercase; color: var(--feed-soft); }
+.feed-chip { flex: none; border: 1px solid var(--feed-line); background: var(--feed-chip-bg); color: inherit; border-radius: 999px; padding: 0.3rem 0.85rem; font-size: 0.9rem; line-height: 1.3; white-space: nowrap; cursor: pointer; }
+.feed-chip:hover { border-color: var(--feed-accent); }
+.feed-chip:focus-visible { outline: 2px solid var(--feed-accent); outline-offset: 2px; }
+.feed-chip[aria-pressed="true"] { background: #16393F; border-color: #16393F; color: #fff; }
+[data-bs-theme="dark"] .feed-chip[aria-pressed="true"] { background: #00e5a9; border-color: #00e5a9; color: #16393F; }
+.feed-count { margin: 0.35rem 0 0; font-size: 0.85rem; color: var(--feed-soft); }
+
+/* The list fills the page width. Cards without a picture keep a readable line length. */
+.feed-list { max-width: none; }
+.feed-card:not(.feed-card--visual) .feed-card-body { max-width: 54rem; }
+.feed-month { margin: 2rem 0 0.25rem; font-size: 0.8rem; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; color: var(--feed-soft); }
+.feed-card { position: relative; display: flex; gap: 1.25rem; align-items: flex-start; padding: 1.25rem 0; border-bottom: 1px solid var(--feed-line); }
+.feed-card[hidden], .feed-month[hidden] { display: none; }
+.feed-card-body { flex: 1 1 auto; min-width: 0; }
+.feed-card-image { flex: none; width: 11rem; }
+.feed-card-image img { width: 100%; height: auto; aspect-ratio: 16 / 9; object-fit: cover; border-radius: 6px; display: block; }
+.feed-meta { display: flex; flex-wrap: wrap; gap: 0.25rem 0.5rem; align-items: center; margin: 0 0 0.4rem; font-size: 0.82rem; color: var(--feed-soft); }
+.feed-kind { font-size: 0.7rem; font-weight: 700; letter-spacing: 0.06em; text-transform: uppercase; border-radius: 4px; padding: 0.12rem 0.45rem; }
+.feed-kind--intel { background: #16393F; color: #fff; }
+.feed-kind--tuesday { background: #00e5a9; color: #16393F; }
+.feed-kind--report { background: #213246; color: #fff; }
+.feed-kind--plain { border: 1px solid var(--feed-line); color: var(--feed-soft); font-weight: 600; }
+[data-bs-theme="dark"] .feed-kind--intel { background: #2b6a75; }
+.feed-title { font-size: 1.2rem; line-height: 1.3; margin: 0 0 0.35rem; }
+.feed-title a { text-decoration: none; }
+.feed-card:hover .feed-title a { text-decoration: underline; }
+.feed-summary { margin: 0; display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 3; overflow: hidden; }
+/* Reports have no "One action" line, so their description gets more room */
+.feed-card--report .feed-summary { -webkit-line-clamp: 6; }
+.feed-action { margin: 0.6rem 0 0; padding-left: 0.75rem; border-left: 3px solid var(--feed-accent); font-size: 0.95rem; display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 3; overflow: hidden; }
+.feed-action-label { font-size: 0.7rem; font-weight: 700; letter-spacing: 0.06em; text-transform: uppercase; color: var(--feed-accent); margin-right: 0.35rem; }
+.feed-empty { padding: 2rem 0; color: var(--feed-soft); }
+.feed-reset { border: 0; background: none; padding: 0; color: var(--feed-accent); text-decoration: underline; cursor: pointer; }
+.feed-more { margin: 1.5rem 0 2rem; }
+
+@media (max-width: 575.98px) {
+  .feed-card { flex-direction: column-reverse; gap: 0.75rem; }
+  .feed-card-image { width: 100%; }
+  .feed-title { font-size: 1.1rem; }
+}
+.feed-foot { margin: 0.55rem 0 0; display: flex; flex-wrap: wrap; gap: 0.2rem 1rem; font-size: 0.8rem; color: var(--feed-soft); }
+.feed-foot-label { font-size: 0.68rem; font-weight: 700; letter-spacing: 0.06em; text-transform: uppercase; margin-right: 0.3rem; }
+.feed-source { display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 1; overflow: hidden; }
+.feed-topics { white-space: normal; }
+
+/* Latest-of-each strip above the feed */
+.feed-strip-title { font-size: 1.05rem; margin: 0 0 0.5rem; }
+.feed-strip-title a { text-decoration: none; }
+.feed-strip-list { list-style: none; padding: 0; margin: 0 0 0.6rem; }
+.feed-strip-list li { padding: 0.35rem 0; border-bottom: 1px solid rgba(128, 128, 128, 0.22); font-size: 0.95rem; line-height: 1.35; }
+
+/* Visual cards: words on the left so every title starts on the same edge, picture on the right */
+.feed-card--visual { flex-direction: row; gap: 1.5rem; padding: 1.5rem 0; }
+.feed-card--visual .feed-card-image { width: 24rem; max-width: 42%; }
+.feed-card--visual .feed-card-image img { border-radius: 8px; box-shadow: 0 4px 18px rgba(0, 0, 0, 0.22); }
+.feed-card--visual .feed-title { font-size: 1.3rem; }
+@media (max-width: 767.98px) {
+  .feed-card--visual { flex-direction: column-reverse; gap: 0.85rem; }
+  .feed-card--visual .feed-card-image { width: 100%; max-width: none; }
+}
+
+/* Key-fact visuals on INTEL cards (layouts/_partials/feed-visual.html) */
+.feed-visual { background: #16393F; color: #fff; border-radius: 8px; padding: 1.1rem 1.2rem; aspect-ratio: 16 / 9; display: flex; flex-direction: column; justify-content: center; box-shadow: 0 4px 18px rgba(0, 0, 0, 0.22); }
+[data-bs-theme="dark"] .feed-visual { background: #173d44; border: 1px solid rgba(0, 229, 169, 0.18); }
+.feed-visual p { margin: 0; }
+.feed-visual-value { font-size: 3.4rem; font-weight: 800; line-height: 1; color: #00e5a9; letter-spacing: -0.02em; }
+.feed-visual-value--long { font-size: 2.1rem; }
+.feed-visual-caption { margin-top: 0.6rem !important; font-size: 0.92rem; line-height: 1.35; color: #fff; }
+.feed-visual-source { margin-top: 0.35rem !important; font-size: 0.72rem; letter-spacing: 0.03em; color: rgba(255, 255, 255, 0.66); }
+.feed-visual-bars { display: grid; grid-template-columns: auto 1fr auto; gap: 0.4rem 0.6rem; align-items: center; font-size: 0.8rem; }
+.feed-visual-bar-row { display: contents; }
+.feed-visual-bar-label { color: rgba(255, 255, 255, 0.82); max-width: 8.5rem; line-height: 1.2; }
+.feed-visual-bar-track { height: 0.85rem; background: rgba(255, 255, 255, 0.1); border-radius: 3px; overflow: hidden; }
+.feed-visual-bar-fill { display: block; height: 100%; background: #00e5a9; border-radius: 3px; }
+.feed-visual-bar-value { font-weight: 700; color: #00e5a9; min-width: 2.4rem; text-align: right; white-space: nowrap; }
+.feed-visual-steps { list-style: none; counter-reset: step; margin: 0; padding: 0; display: grid; gap: 0.4rem; }
+.feed-visual-steps li { counter-increment: step; display: flex; gap: 0.6rem; align-items: center; font-size: 0.92rem; font-weight: 600; }
+.feed-visual-steps li::before { content: counter(step); flex: none; width: 1.5rem; height: 1.5rem; border-radius: 50%; background: #00e5a9; color: #16393F; font-size: 0.8rem; font-weight: 800; display: grid; place-items: center; }
+.feed-visual-steps li:last-child { color: #00e5a9; }
+@media (max-width: 767.98px) { .feed-visual { aspect-ratio: auto; } }

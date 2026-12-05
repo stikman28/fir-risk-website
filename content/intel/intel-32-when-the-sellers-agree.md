@@ -8,6 +8,13 @@ date: 2026-07-17
 type: "intel"
 intel_type: "TREND"
 tags: ["Threat Intelligence", "Security Strategy", "Board Governance", "Exposure Management", "Vendor Risk", "Verizon DBIR", "CISO", "MITRE ATT&CK", "Risk Management"]
+visual:
+  kind: "bars"
+  bars:
+    - {label: "VulnCheck", value: 28.96, display: "28.96%"}
+    - {label: "Verizon DBIR", value: 29, display: "29%"}
+  caption: "Known-exploited flaws attacked on or before disclosure day, in two separate datasets"
+  source: "VulnCheck and Verizon, 2026 reports"
 ---
 
 ## The INTEL

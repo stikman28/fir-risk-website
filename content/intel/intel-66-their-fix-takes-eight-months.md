@@ -8,6 +8,13 @@ date: 2026-12-02
 type: "intel"
 intel_type: "TECHNIQUE"
 tags: ["SIGNALS", "Third-Party Risk", "Identity Security", "MITRE ATT&CK", "MITRE ATLAS", "Verizon DBIR", "Mandiant", "CISO", "Risk Management"]
+visual:
+  kind: "bars"
+  bars:
+    - {label: "Missing MFA", value: 1, display: "~1 month"}
+    - {label: "Weak passwords, permissions", value: 8, display: "~8 months"}
+  caption: "Time for third parties to fix half of their findings"
+  source: "Verizon DBIR 2026"
 ---
 
 ## The INTEL

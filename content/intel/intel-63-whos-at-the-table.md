@@ -8,6 +8,17 @@ date: 2026-11-26
 type: "intel"
 intel_type: "TREND"
 tags: ["SIGNALS", "Identity Security", "Threat Detection", "MITRE ATT&CK", "MITRE ATLAS", "CrowdStrike", "Red Canary", "CISO", "Risk Management"]
+visual:
+  kind: "bars"
+  bars:
+    - {label: "2020", value: 51, display: "51%"}
+    - {label: "2021", value: 62, display: "62%"}
+    - {label: "2022", value: 71, display: "71%"}
+    - {label: "2023", value: 75, display: "75%"}
+    - {label: "2024", value: 79, display: "79%"}
+    - {label: "2025", value: 82, display: "82%"}
+  caption: "Detections that involved no malware"
+  source: "CrowdStrike 2026 Global Threat Report"
 ---
 
 ## The INTEL

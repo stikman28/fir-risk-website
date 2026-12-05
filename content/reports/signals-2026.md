@@ -7,6 +7,7 @@ meta:
 date: 2026-11-13
 type: "report"
 pdf: "/reports/FIR-SIGNALS-2026.pdf"
+feed_image: "/video/FIR-SIGNALS-2026-poster.jpg"
 tags: ["SIGNALS", "Board Oversight", "CEO", "Third-Party Risk", "AI Governance", "Ransomware", "Risk Management"]
 ---
 
