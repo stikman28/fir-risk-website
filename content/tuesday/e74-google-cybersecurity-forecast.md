@@ -8,6 +8,11 @@ thumbnail: "/images/tuesday/e74-new-year.png"
 source: "Google Cybersecurity Forecast 2026"
 sourceUrl: "https://cloud.google.com/security/resources/cybersecurity-forecast"
 tags: ["AI", "Deepfakes", "Cloud Security", "MITRE ATT&CK"]
+visual:
+  kind: "steps"
+  steps: ["AI systems become the attack surface", "Deepfakes and voice cloning reinvent social engineering", "AI agents act without anyone approving it"]
+  caption: "Three shifts in Google's forecast for 2026"
+  source: "Google Cybersecurity Forecast 2026"
 ---
 ## What You Need to Know
 
