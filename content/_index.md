@@ -125,8 +125,8 @@ description: "AI solutions, data platforms, and risk intelligence for cyber, fra
   </div>
 
   <h3 id="latest-research" class="h4 mt-5 mb-1">Latest research</h3>
-  <p class="text-muted mb-2">The three newest pieces. Free, no sign-up.</p>
-{{< feed limit="3" more="/intel/" >}}
+  <p class="text-muted mb-2">Tuesday editions, INTEL briefs and reports, newest first. Free, no sign-up.</p>
+{{< feed limit="6" more="/intel/" >}}
 
   <div class="row g-4">
     <div class="col-md-4">
