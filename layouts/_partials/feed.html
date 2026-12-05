@@ -126,5 +126,5 @@
   {{- end }}
 </div>
 {{- if $filters }}
-<script src="/js/feed.js" defer></script>
+<script src="/js/feed.js?v={{ os.ReadFile "static/js/feed.js" | md5 | truncate 10 "" }}" defer></script>
 {{- end }}
