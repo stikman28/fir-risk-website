@@ -71,11 +71,12 @@
 
       {{/* Tuesday editions and reports: small image, resized at build time */}}
       {{- $img := "" -}}
-      {{- with .Params.thumbnail -}}
+      {{/* A card shows one picture: the key-fact visual wins over an original image */}}
+      {{- if not .Params.visual }}{{ with .Params.thumbnail -}}
         {{- with resources.Get (strings.TrimPrefix "/" .) -}}
           {{- $img = (.Fill "800x450 webp q80").RelPermalink -}}
         {{- end -}}
-      {{- end -}}
+      {{- end -}}{{ end -}}
 
       {{- $thisMonth := .Date.Format "January 2006" -}}
       {{- if ne $thisMonth $month -}}
