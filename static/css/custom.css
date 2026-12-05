@@ -380,7 +380,7 @@ main p a:not(.btn) {
 .feed-action-label { font-size: 0.7rem; font-weight: 700; letter-spacing: 0.06em; text-transform: uppercase; color: var(--feed-accent); margin-right: 0.35rem; }
 .feed-empty { padding: 2rem 0; color: var(--feed-soft); }
 .feed-reset { border: 0; background: none; padding: 0; color: var(--feed-accent); text-decoration: underline; cursor: pointer; }
-.feed-more { margin: 1.5rem 0 0; }
+.feed-more { margin: 1.5rem 0 2rem; }
 
 @media (max-width: 575.98px) {
   .feed-card { flex-direction: column-reverse; gap: 0.75rem; }
