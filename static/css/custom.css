@@ -376,6 +376,8 @@ main p a:not(.btn) {
 .feed-title a { text-decoration: none; }
 .feed-card:hover .feed-title a { text-decoration: underline; }
 .feed-summary { margin: 0; display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 3; overflow: hidden; }
+/* Reports have no "One action" line, so their description gets more room */
+.feed-card--report .feed-summary { -webkit-line-clamp: 6; }
 .feed-action { margin: 0.6rem 0 0; padding-left: 0.75rem; border-left: 3px solid var(--feed-accent); font-size: 0.95rem; display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 3; overflow: hidden; }
 .feed-action-label { font-size: 0.7rem; font-weight: 700; letter-spacing: 0.06em; text-transform: uppercase; color: var(--feed-accent); margin-right: 0.35rem; }
 .feed-empty { padding: 2rem 0; color: var(--feed-soft); }

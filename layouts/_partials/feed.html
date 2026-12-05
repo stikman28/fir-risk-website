@@ -77,6 +77,8 @@
           {{- $img = (.Fill "800x450 webp q80").RelPermalink -}}
         {{- end -}}
       {{- end -}}{{ end -}}
+      {{/* feed_image: a ready-made picture in static/, for a page with no thumbnail (SIGNALS uses its cover) */}}
+      {{- if and (not $img) (not .Params.visual) }}{{ with .Params.feed_image }}{{ $img = . }}{{ end }}{{ end -}}
 
       {{- $thisMonth := .Date.Format "January 2006" -}}
       {{- if ne $thisMonth $month -}}
