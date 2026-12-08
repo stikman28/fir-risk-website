@@ -1,11 +1,12 @@
 ---
-title: "INTEL-71: AI Use at Work Tripled. Two in Three Sign In With a Personal Account."
+title: "INTEL-74: AI Use at Work Tripled. Two in Three Sign In With a Personal Account."
 seoTitle: "Verizon DBIR 2026: Employee AI Use Tripled in a Year"
 description: "The share of employees who use AI regularly on their work devices tripled in a year, from 15% to 45%, and two in three AI users sign in with an account the company doesn't control. Give employees an approved AI tool on a company account, then track personal-account use until it falls."
 meta:
   description: "Verizon DBIR 2026: 45% of employees use AI regularly at work, up from 15%, and 67% use personal accounts. Move it onto company accounts."
-date: 2026-12-14
+date: 2026-12-18
 type: "intel"
+aliases: ["/intel/intel-71-ai-use-tripled/"]
 intel_type: "TREND"
 tags: ["SIGNALS", "AI Governance", "Shadow AI", "Data Security", "Insider Risk", "Verizon DBIR", "CISO", "Risk Management"]
 visual:
@@ -53,7 +54,7 @@ This is the first half of the SIGNALS board question for Signal 05: "Which AI to
 ## MITRE ATT&CK
 
 - **Not technique-specific.** This INTEL is about employees' own use of AI, not an attack. Verizon classes it as a non-malicious insider action.
-- For the attack side of Signal 05, see the MITRE ATT&CK and ATLAS appendix in SIGNALS 2026 and [INTEL-73](/intel/intel-73-prompt-injection-wont-be-solved/).
+- For the attack side of Signal 05, see the MITRE ATT&CK and ATLAS appendix in SIGNALS 2026 and [INTEL-76](/intel/intel-76-prompt-injection-wont-be-solved/).
 
 ---
 
