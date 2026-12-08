@@ -1,11 +1,12 @@
 ---
-title: "INTEL-70: The AI Agent as Attack Vector: Delete Rights in the Wrong Hands"
+title: "INTEL-71: The AI Agent as Attack Vector: Delete Rights in the Wrong Hands"
 seoTitle: "AI Agents as Attack Vector: Check What They Can Delete"
 description: "Ransomware crews turn an organization's own admin tools into the delivery system, and AI agents with delete rights belong to that admin layer. No agent should be able to delete backups or cloud resources unless a person approves first."
 meta:
   description: "MITRE ATLAS lists data destruction through an AI agent's tools, with a shipped case. Require human approval before agents delete. SIGNALS 2026."
 date: 2026-12-11
 type: "intel"
+aliases: ["/intel/intel-70-the-agent-as-attack-vector/"]
 intel_type: "TECHNIQUE"
 tags: ["SIGNALS", "AI Security", "Agentic AI", "Ransomware", "Cyber Resilience", "MITRE ATT&CK", "MITRE ATLAS", "Mandiant", "CISO", "Risk Management"]
 visual:

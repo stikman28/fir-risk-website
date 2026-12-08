@@ -54,7 +54,7 @@ This is why Signal 04 is a signal this year. Paying is no longer the main decisi
 
 **MITRE ATLAS** (attacks on AI systems, v2026.11)
 
-- No ATLAS technique covers backup destruction on its own. The AI side of this signal, AI agents that can delete data (AML.T0101), is INTEL-70.
+- No ATLAS technique covers backup destruction on its own. The AI side of this signal, AI agents that can delete data (AML.T0101), is INTEL-71.
 
 ---
 

@@ -1,11 +1,12 @@
 ---
-title: "INTEL-73: No AI Lab Expects to Solve Prompt Injection. Limit What the Agent Can Do."
+title: "INTEL-76: No AI Lab Expects to Solve Prompt Injection. Limit What the Agent Can Do."
 seoTitle: "Prompt Injection Won't Be Solved: Limit AI Agent Access"
 description: "None of the three leading AI labs expects prompt injection to be fully solved, so the control that holds is the one you set. For each AI agent, have its owner write down what it can read and what it is allowed to do, then remove any access it doesn't need."
 meta:
   description: "OpenAI, Anthropic and Google say prompt injection can't be fully solved. Limit what each AI agent can read and do. SIGNALS 2026, MITRE ATLAS."
-date: 2026-12-18
+date: 2026-12-23
 type: "intel"
+aliases: ["/intel/intel-73-prompt-injection-wont-be-solved/"]
 intel_type: "TECHNIQUE"
 tags: ["SIGNALS", "AI Security", "Agentic AI", "Prompt Injection", "MITRE ATLAS", "OWASP", "CISO", "Risk Management"]
 visual:

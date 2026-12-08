@@ -1,11 +1,12 @@
 ---
-title: "INTEL-72: What Unapproved AI Adds to a Breach: $670,000"
+title: "INTEL-75: What Unapproved AI Adds to a Breach: $670,000"
 seoTitle: "IBM Cost of a Data Breach 2025: Shadow AI Adds $670K"
 description: "IBM found that breaches at organizations with high levels of unapproved AI cost about $670,000 more, and one in five breached organizations traced a breach to it. Ask when the company last checked for AI tools in use without approval, and what it found."
 meta:
   description: "IBM Cost of a Data Breach 2025: shadow AI added $670,000 to breach costs and only 34% audit for it. Schedule a regular check. SIGNALS 2026."
-date: 2026-12-16
+date: 2026-12-21
 type: "intel"
+aliases: ["/intel/intel-72-what-unapproved-ai-costs/"]
 intel_type: "TREND"
 tags: ["SIGNALS", "AI Governance", "Shadow AI", "Data Breach", "IBM Cost of a Data Breach", "MITRE ATLAS", "CISO", "Risk Management"]
 visual:
@@ -17,7 +18,7 @@ visual:
 
 ## The INTEL
 
-**INTEL-71 showed how much AI use runs outside company control. IBM put a price on it: at organizations with high levels of unapproved AI, a breach cost about $670,000 more. One in five breached organizations traced a breach to it.**
+**INTEL-74 showed how much AI use runs outside company control. IBM put a price on it: at organizations with high levels of unapproved AI, a breach cost about $670,000 more. One in five breached organizations traced a breach to it.**
 
 What IBM's Cost of a Data Breach Report 2025 found, from 600 organizations breached between March 2024 and February 2025:
 
@@ -37,7 +38,7 @@ The cost comes from what the company doesn't know. IBM found the data in these i
 
 A policy is only the start. IBM's figures show most breached organizations had no finished policy, and most of those with a policy did not regularly check whether it was followed.
 
-**Our read:** a regular check for unapproved AI is the cheapest control in this picture, because it turns an unknown into a list someone can act on. A caution on the number: it comes from one study of organizations that had already been breached, in the year to February 2025. Verizon's 2026 data ([INTEL-71](/intel/intel-71-ai-use-tripled/)) shows the use has grown sharply since then.
+**Our read:** a regular check for unapproved AI is the cheapest control in this picture, because it turns an unknown into a list someone can act on. A caution on the number: it comes from one study of organizations that had already been breached, in the year to February 2025. Verizon's 2026 data ([INTEL-74](/intel/intel-74-ai-use-tripled/)) shows the use has grown sharply since then.
 
 ---
 
@@ -58,7 +59,7 @@ A policy is only the start. IBM's figures show most breached organizations had n
 
 - [FIR SIGNALS 2026](/reports/signals-2026/) — Signal 05, with the board question and the appendix for security teams
 - [IBM Cost of a Data Breach Report 2025](https://www.ibm.com/reports/data-breach) — Primary source
-- [FIR Risk INTEL-71 — AI Use at Work Tripled](/intel/intel-71-ai-use-tripled/) — How much AI use runs on personal accounts
+- [FIR Risk INTEL-74 — AI Use at Work Tripled](/intel/intel-74-ai-use-tripled/) — How much AI use runs on personal accounts
 - [FIR Risk Tuesday E66 — The AI Oversight Gap](/tuesday/e66-ai-oversight-gap/) — Our full read of the IBM report
 
 ---
