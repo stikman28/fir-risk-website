@@ -133,7 +133,13 @@ Every stocking has the same label inside.
 
 **TSMC names no one.** Its ten largest customers made up 78% of its 2025 revenue, up from 70% in 2023. Its second-largest customer grew from 12% to 17%. The 20-F gives no names, and we don't match them to the other four. On Taiwan, TSMC's own filing is brief: one sentence notes that markets have treated tensions between Taiwan and China "as occasions to depress general market prices." The phrase "cross-strait" doesn't appear.
 
-**What it means.** Four of the five depend on the same foundry for their most advanced chips, and that foundry depends on a handful of customers. The customers' filings describe the operational dependence more fully than the foundry's own. For a reader, the practical question is not whether your AI provider uses TSMC, since almost all of them do through these four, but what your provider's plan is if that capacity is delayed or rationed.
+**What is changing.** The concentration is being worked on, and the filings show how far that has got.
+
+- **TSMC in the U.S.** TSMC Arizona "plans to build and operate multiple advanced semiconductor manufacturing facilities in Phoenix, Arizona." TSMC reports: "Our first facility successfully entered high volume production at the end of 2024. Construction of our second facility is ongoing, and the construction of our third facility commenced in 2025." Its table of fabs lists the Arizona fab's most advanced technology in volume production as 5 nanometer, against 3 and 2 nanometer at its newest fabs in Taiwan. The filing gives no share of output for Arizona, and it still says: "The majority of our principal executive officers and our principal production facilities are located in the R.O.C."
+- **Intel as a second source.** "At the start of 2026, we released our first products manufactured on Intel 18A, our most advanced leading-edge semiconductor manufacturing technology, or node, in high volume production." Intel has not yet signed a significant outside customer for its foundry (section 9).
+- **New entrants.** SpaceX's prospectus describes Terafab, a chip-making initiative with Tesla and Intel (E99). So far it is a framework: "Any specific projects undertaken pursuant to this framework will be subject to separate negotiations and agreements."
+
+**What it means.** Four of the five depend on the same foundry for their most advanced chips, and that foundry depends on a handful of customers. The customers' filings describe the operational dependence more fully than the foundry's own. The alternatives are real but early, and the most advanced processes are still made in Taiwan. For a reader, the practical question is not whether your AI provider uses TSMC, since almost all of them do through these four, but what your provider's plan is if that capacity is delayed or rationed.
 
 ---
 
