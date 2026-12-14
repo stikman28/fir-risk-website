@@ -32,7 +32,7 @@ What SpaceX's filings show:
 - **How fast they can leave.** SpaceX's cloud contracts are "typically three years and terminable by either party upon 90 days' notice."
 - **More since.** On December 1, SpaceX signed an equipment lease under which the lessor will buy up to about $51.3 billion of GPU equipment for it, on terms of about five years.
 
-SpaceX names neither large customer. The one cloud customer it does name is Anthropic, at "$1.25 billion per month through May 2029." Anthropic's own filing says that after initial periods ending in January and March 2027, the agreements "may be cancelled by either party upon 90 days' advance written notice." No filing says whether Anthropic is one of the two large customers, and we don't assume it.
+SpaceX names neither large customer. The one cloud customer it does name is Anthropic: its June prospectus says Anthropic agreed to pay "$1.25 billion per month through May 2029." Anthropic's own prospectus, in November, puts its commitment at "approximately $3.1 billion in the aggregate per month" once all capacity is delivered, up to $120.5 billion in total. It also says that after initial periods ending in January and March 2027, each agreement "may be cancelled by either party upon 90 days' advance written notice." No filing says whether Anthropic is one of the two large customers, and we don't assume it.
 
 *Disclosure: FIR Risk uses AI models from several providers, including Anthropic.*
 
